@@ -1,10 +1,10 @@
 # Auto-updated daily by .github/workflows/project-stats.yml — do not edit by hand.
 contextbench:
-  github_stars: 148
-  hf_downloads: 575
+  github_stars: 149
+  hf_downloads: 563
 prometheus:
   github_stars: 1153
 terminalworld:
   github_stars: 56
-  hf_downloads: 12265
-updated: '2026-12-06'
+  hf_downloads: 12286
+updated: '2026-12-07'
